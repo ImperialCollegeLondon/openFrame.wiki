@@ -1,0 +1,3 @@
+# OF-AD-SBSM30-CM
+
+The OF-AD-SBSM30-CM is an adapter that has an SM30 smoothbore on one end, and a male C-mount thread on the other. It is typically used to allow a C-mount threaded detector to be easily attached to an _openFrame_ [OF-LL-65](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-65) layer via the [OF-CL-SM30](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-CL-SM30) clamp.
