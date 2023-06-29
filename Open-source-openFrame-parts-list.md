@@ -17,16 +17,16 @@ Parts for the _openFrame_ are currently classed as either being:
 |---------|--|-----|--|-------------|--|---|--|-|--|-|------------|-----------------------------------------------------|
 |OF       |\-|LL   |\-|65           |\-|   |\-| |\-| |[OF-LL-65](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-65)    |openFrame, Layer, 65mm                               |
 |OF       |\-|LL   |\-|80           |\-|   |\-| |\-| |[OF-LL-80](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-80)    |openFrame, Layer, 80mm                               |
-|OF       |\-|LL   |\-|TL           |\-|   |\-| |\-| |OF-LL-TL    |openFrame, Layer, tube lens spacer                   |
-|OF       |\-|LL   |\-|BP           |\-|   |\-| |\-| |OF-LL-BP    |openFrame, Layer, base plate                         |
-|OF       |\-|LL   |\-|SP           |\-|   |\-| |\-| |OF-LL-SP    |openFrame, Layer, stage plate                        |
-|OF       |\-|LL   |\-|FL           |\-|MOT|\-| |\-| |OF-LL-FL-MOT|openFrame, Layer, Focusing Layer, motorised z options|
+|OF       |\-|LL   |\-|TL           |\-|   |\-| |\-| |[OF-LL-TL](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-TL)    |openFrame, Layer, tube lens spacer                   |
+|OF       |\-|LL   |\-|BP           |\-|   |\-| |\-| |[OF-LL-BP](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-BP)    |openFrame, Layer, base plate                         |
+|OF       |\-|LL   |\-|SP           |\-|   |\-| |\-| |[OF-LL-SP](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-SP)    |openFrame, Layer, stage plate                        |
+|OF       |\-|LL   |\-|FL           |\-|MOT|\-| |\-| |[OF-LL-FL-MOT](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-FL-MOT)|openFrame, Layer, Focusing Layer, motorised z options|
 
 ### Inserts
 
 |OpenFrame|\-|Layer Insert|\-|Size/function|\-|x|\-|x|\-|x|Part name|Description                                                 |
 |---------|--|------------|--|-------------|--|-|--|-|--|-|---------|------------------------------------------------------------|
-|OF       |\-|IN          |\-|MCH          |\-| |\-| |\-| |OF-IN-MCH|openFrame, Layer insert, For holding mirror/cube via adapter|
+|OF       |\-|IN          |\-|MCH          |\-| |\-| |\-| |[OF-IN-MCH](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-IN-MCH)|openFrame, Layer insert, For holding mirror/cube via adapter|
 
 ### Port plugs
 
