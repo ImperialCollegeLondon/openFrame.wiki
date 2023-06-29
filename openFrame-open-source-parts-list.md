@@ -15,8 +15,8 @@ Parts for the _openFrame_ are currently classed as either being:
 
 |OpenFrame|\-|Layer|\-|Size/function|\-|Subvariant|\-|x|\-|x|Part name   |Description                                          |
 |---------|--|-----|--|-------------|--|---|--|-|--|-|------------|-----------------------------------------------------|
-|OF       |\-|LL   |\-|65           |\-|   |\-| |\-| |OF-LL-65    |openFrame, Layer, 65mm                               |
-|OF       |\-|LL   |\-|80           |\-|   |\-| |\-| |OF-LL-80    |openFrame, Layer, 80mm                               |
+|OF       |\-|LL   |\-|65           |\-|   |\-| |\-| |[OF-LL-65](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-65)    |openFrame, Layer, 65mm                               |
+|OF       |\-|LL   |\-|80           |\-|   |\-| |\-| |[OF-LL-80](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-80)    |openFrame, Layer, 80mm                               |
 |OF       |\-|LL   |\-|TL           |\-|   |\-| |\-| |OF-LL-TL    |openFrame, Layer, tube lens spacer                   |
 |OF       |\-|LL   |\-|BP           |\-|   |\-| |\-| |OF-LL-BP    |openFrame, Layer, base plate                         |
 |OF       |\-|LL   |\-|SP           |\-|   |\-| |\-| |OF-LL-SP    |openFrame, Layer, stage plate                        |
