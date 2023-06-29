@@ -1,7 +1,9 @@
 # OF-IN-MCH
 
+![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/2a3bfb42-6772-4cee-922f-f95b605a4493)
+
 The OF-IN-MCH is an insert for holding a mirror or dichroic cube holder within some _openFrame_ layers, typically an [OF-LL-65](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-65) or [OF-LL-80](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-80). 
 
 If mounting a dichroic, the base design takes either a [Thorlabs CM1-DCH/M](https://www.thorlabs.com/thorproduct.cfm?partnumber=CM1-DCH/M) or a holder for [Cairn filter cubes](https://cairn-research.eu/products/accessories/filter-cubes/). If you wish to use a different holder for dichroics, then soem modification of the OF-IN-MCH will be required.
 
-If you are mounting a mirror, then an OF-AD-MCH-M45 can be attached to the OF-IN-MCH, and will allow the attachment of a 45-degree mirror prism. The design of the OF-AD-MCH-M45 is based on an Edmund Optics [#89-632 right angle turning mirror](https://www.meetoptics.com/mirrors/prisms/right-angle-prism-mirror/s/edmund-optics/p/89-632), but can be adapted as required.
+If you are mounting a mirror, then an OF-AD-MCH-M45 can be attached to the OF-IN-MCH, and will allow the attachment of a 45-degree mirror prism. The design of the OF-AD-MCH-M45 is based on an [Edmund Optics #89-632 right angle turning mirror](https://www.meetoptics.com/mirrors/prisms/right-angle-prism-mirror/s/edmund-optics/p/89-632), but can be adapted as required.
