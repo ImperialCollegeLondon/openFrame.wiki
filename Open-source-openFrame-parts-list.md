@@ -32,8 +32,8 @@ Parts for the _openFrame_ are currently classed as either being:
 
 |OpenFrame|\-|Port Plug|\-|Size/function|\-|x|\-|x|\-|x|Part name |Description                           |
 |---------|--|---------|--|-------------|--|-|--|-|--|-|----------|--------------------------------------|
-|OF       |\-|PP       |\-|SM30         |\-| |\-| |\-| |OF-PP-SM30|openFrame, Port plug, For SM30 tube OD|
-|OF       |\-|PP       |\-|SM2          |\-| |\-| |\-| |OF-PP-SM2 |openFrame, Port plug, For SM2 tube OD |
+|OF       |\-|PP       |\-|SM30         |\-| |\-| |\-| |[OF-PP-SM30](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-PP-SM30)|openFrame, Port plug, For SM30 tube OD|
+|OF       |\-|PP       |\-|SM2          |\-| |\-| |\-| |[OF-PP-SM2](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-PP-SM2) |openFrame, Port plug, For SM2 tube OD |
 
 ### Aperture covers
 
