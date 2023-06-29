@@ -13,21 +13,65 @@ Parts for the _openFrame_ are currently classed as either being:
 
 ### Layers
 
+|OpenFrame|\-|Layer|\-|Size/function|\-|Subvariant|\-|x|\-|x|Part name   |Description                                          |
+|---------|--|-----|--|-------------|--|---|--|-|--|-|------------|-----------------------------------------------------|
+|OF       |\-|LL   |\-|65           |\-|   |\-| |\-| |OF-LL-65    |openFrame, Layer, 65mm                               |
+|OF       |\-|LL   |\-|80           |\-|   |\-| |\-| |OF-LL-80    |openFrame, Layer, 80mm                               |
+|OF       |\-|LL   |\-|TL           |\-|   |\-| |\-| |OF-LL-TL    |openFrame, Layer, tube lens spacer                   |
+|OF       |\-|LL   |\-|BP           |\-|   |\-| |\-| |OF-LL-BP    |openFrame, Layer, base plate                         |
+|OF       |\-|LL   |\-|SP           |\-|   |\-| |\-| |OF-LL-SP    |openFrame, Layer, stage plate                        |
+|OF       |\-|LL   |\-|FL           |\-|MOT|\-| |\-| |OF-LL-FL-MOT|openFrame, Layer, Focusing Layer, motorised z options|
 
 ### Inserts
 
+|OpenFrame|\-|Layer Insert|\-|Size/function|\-|x|\-|x|\-|x|Part name|Description                                                 |
+|---------|--|------------|--|-------------|--|-|--|-|--|-|---------|------------------------------------------------------------|
+|OF       |\-|IN          |\-|MCH          |\-| |\-| |\-| |OF-IN-MCH|openFrame, Layer insert, For holding mirror/cube via adapter|
 
 ### Port plugs
 
+|OpenFrame|\-|Port Plug|\-|Size/function|\-|x|\-|x|\-|x|Part name |Description                           |
+|---------|--|---------|--|-------------|--|-|--|-|--|-|----------|--------------------------------------|
+|OF       |\-|PP       |\-|SM30         |\-| |\-| |\-| |OF-PP-SM30|openFrame, Port plug, For SM30 tube OD|
+|OF       |\-|PP       |\-|SM2          |\-| |\-| |\-| |OF-PP-SM2 |openFrame, Port plug, For SM2 tube OD |
 
 ### Aperture covers
 
+|OpenFrame|\-|Aperture Cover plate|\-|Size/function|\-|x|\-|x|\-|x|Part name|Description                             |
+|---------|--|--------------------|--|-------------|--|-|--|-|--|-|---------|----------------------------------------|
+|OF       |\-|AC                  |\-|00           |\-| |\-| |\-| |OF-AC-00 |openFrame, Aperture cover plate, Type 00|
 
 ### Clamps
 
+|OpenFrame|\-|Clamp|\-|Size/function|\-|x|\-|x|\-|x|Part name |Description                           |
+|---------|--|-----|--|-------------|--|-|--|-|--|-|----------|--------------------------------------|
+|OF       |\-|CL   |\-|LC           |  | |\-| |\-| |OF-CL-LC  |openFrame, clamp, For attaching layers|
+|OF       |\-|CL   |\-|SM30         |\-| |\-| |\-| |OF-CL-SM30|openFrame, C-clamp, For SM30 OD       |
+|OF       |\-|CL   |\-|SM2          |\-| |\-| |\-| |OF-CL-SM2 |openFrame, C-clamp, For SM2 OD        |
 
 ### Transilluminator
 
+|OpenFrame|\-|Transilluminator|\-|Size/function|\-|x|\-|x|\-|x|Part name   |Description                                                             |
+|---------|--|----------------|--|-------------|--|-|--|-|--|-|------------|------------------------------------------------------------------------|
+|OF       |\-|TI              |\-|PILLAR       |\-| |\-| |\-| |OF-TI-PILLAR|openFrame, Transilluminator, Basic pillar with stage mounting attachment|
+|OF       |\-|TI              |\-|ARM          |\-| |\-| |\-| |OF-TI-ARM   |openFrame, Transilluminator, Basic arm                                  |
 
 ### Adpaters
 
+|OpenFrame|\-|Adapter|\-|From     |\-|To       |\-|Type   |\-|Subvariant|Part name              |Description                                                                                                                         |
+|---------|--|-------|--|---------|--|---------|--|-------|--|----------|-----------------------|------------------------------------------------------------------------------------------------------------------------------------|
+|OF       |\-|AD     |\-|SBSM30   |\-|CM       |\-|       |\-|          |OF-AD-SBSM30-CM        |openFrame, Adapter, From SM30 smoothbore, To C-mount                                                                                |
+|OF       |\-|AD     |\-|SBSM2    |\-|CM       |\-|       |\-|          |OF-AD-SBSM2-CM         |openFrame, Adapter, From SM2 smoothbore, To C-mount                                                                                 |
+|OF       |\-|AD     |\-|SP       |\-|TI-PILLAR|\-|       |\-|          |OF-AD-SP-TI-PILLAR     |openFrame, Adapter, From stage plate, To transillumination pillar                                                                   |
+|OF       |\-|AD     |\-|TI-PILLAR|\-|Ti-ARM   |\-|       |\-|          |OF-AD-TI-PILLAR-TI-ARM |openFrame, Adapter, From transillumination pillar, To transillumination arm                                                         |
+|OF       |\-|AD     |\-|TI-ARM   |\-|SM2      |\-|       |\-|          |OF-AD-TI-ARM-SM2       |openFrame, Adapter, From transillumination arm, To SM2 adapter                                                                      |
+|OF       |\-|AD     |\-|TI-ARM   |\-|LED      |\-|CAIRN  |\-|          |OF-AD-TI-ARM-LED-CAIRN |openFrame, Adapter, From transillumination arm, To LED holder for Cairn LEDs                                                        |
+|OF       |\-|AD     |\-|MCH      |\-|M45      |\-|       |\-|          |OF-AD-MCH-M45          |openFrame, Adapter, From OF-IN-65-MCH, To hold a 45 degree mirror (e.g. Edmund 89-632)                                              |
+|OF       |\-|AD     |\-|FL       |\-|PZ-PI    |\-|Q545   |\-|          |OF-AD-FL-PZ-PI-Q545    |openFrame, Adapter, From Focussing layer To Piezo Z-stage for PI Q545                                                               |
+|OF       |\-|AD     |\-|SP       |\-|ZAB      |\-|PZ-PI  |\-|Q545      |OF-AD-SP-ZAB-PZ-PI-Q545|openFrame, Adapter, From stage plate, To Zaber stage, Assuming motorised PI piezoelectric Z-stage, with PI Q.545 stage              |
+|OF       |\-|AD     |\-|PZ-PI    |\-|Q545     |\-|OBH    |\-|          |OF-AD-PZ-PI-Q545-OBH   |openFrame, Adapter, From PI Q.545 piezo, To objective holder                                                                        |
+|OF       |\-|AD     |\-|OBH      |\-|M25      |\-|60     |\-|          |OF-AD-OBH-M25-60       |openFrame, Adapter, From Objective holder, To M25x0.75 thread, For 60mm parfocal distance objectives                                |
+|OF       |\-|AD     |\-|M25      |\-|RMS      |\-|45     |\-|          |OF-AD-M25-RMS-45       |openFrame, Adapter, From M25x0.75 thread for 60mm parfocal distance objectives, To RMS thread, For 45mm parfocal distance objectives|
+|OF       |\-|AD     |\-|SM2      |\-|TL       |\-|NIKON  |\-|          |OF-AD-SM2-TL-NIKON     |openFrame, Adapter, From SM2, To Nikon Tube lens thread                                                                             |
+|OF       |\-|AD     |\-|SM2      |\-|TL       |\-|OLYMPUS|\-|          |OF-AD-SM2-TL-OLYMPUS   |openFrame, Adapter, From SM2, To Olympus Tube lens thread                                                                           |
+|OF       |\-|AD     |\-|LL       |\-|SM1      |\-|       |\-|          |OF-AD-LL-SM1           |openFrame, Adapter, From Layer, To SM1                                                                                              |
