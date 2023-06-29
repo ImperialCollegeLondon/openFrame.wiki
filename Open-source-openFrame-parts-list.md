@@ -39,28 +39,28 @@ Parts for the _openFrame_ are currently classed as either being:
 
 |OpenFrame|\-|Aperture Cover plate|\-|Size/function|\-|x|\-|x|\-|x|Part name|Description                             |
 |---------|--|--------------------|--|-------------|--|-|--|-|--|-|---------|----------------------------------------|
-|OF       |\-|AC                  |\-|00           |\-| |\-| |\-| |OF-AC-00 |openFrame, Aperture cover plate, Type 00|
+|OF       |\-|AC                  |\-|00           |\-| |\-| |\-| |[OF-AC-00](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-AC-00) |openFrame, Aperture cover plate, Type 00|
 
 ### Clamps
 
 |OpenFrame|\-|Clamp|\-|Size/function|\-|x|\-|x|\-|x|Part name |Description                           |
 |---------|--|-----|--|-------------|--|-|--|-|--|-|----------|--------------------------------------|
-|OF       |\-|CL   |\-|LC           |  | |\-| |\-| |OF-CL-LC  |openFrame, clamp, For attaching layers|
-|OF       |\-|CL   |\-|SM30         |\-| |\-| |\-| |OF-CL-SM30|openFrame, C-clamp, For SM30 OD       |
-|OF       |\-|CL   |\-|SM2          |\-| |\-| |\-| |OF-CL-SM2 |openFrame, C-clamp, For SM2 OD        |
+|OF       |\-|CL   |\-|LC           |  | |\-| |\-| |[OF-CL-LC](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-CL-LC)  |openFrame, clamp, For attaching layers|
+|OF       |\-|CL   |\-|SM30         |\-| |\-| |\-| |[OF-CL-SM30](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-CL-SM30)|openFrame, C-clamp, For SM30 OD       |
+|OF       |\-|CL   |\-|SM2          |\-| |\-| |\-| |[OF-CL-SM2](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-CL-SM2) |openFrame, C-clamp, For SM2 OD        |
 
 ### Transilluminator
 
 |OpenFrame|\-|Transilluminator|\-|Size/function|\-|x|\-|x|\-|x|Part name   |Description                                                             |
 |---------|--|----------------|--|-------------|--|-|--|-|--|-|------------|------------------------------------------------------------------------|
-|OF       |\-|TI              |\-|PILLAR       |\-| |\-| |\-| |OF-TI-PILLAR|openFrame, Transilluminator, Basic pillar with stage mounting attachment|
-|OF       |\-|TI              |\-|ARM          |\-| |\-| |\-| |OF-TI-ARM   |openFrame, Transilluminator, Basic arm                                  |
+|OF       |\-|TI              |\-|PILLAR       |\-| |\-| |\-| |[OF-TI-PILLAR](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-TI-PILLAR)|openFrame, Transilluminator, Basic pillar with stage mounting attachment|
+|OF       |\-|TI              |\-|ARM          |\-| |\-| |\-| |[OF-TI-ARM](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-TI-ARM)   |openFrame, Transilluminator, Basic arm                                  |
 
 ### Adpaters
 
 |OpenFrame|\-|Adapter|\-|From     |\-|To       |\-|Type   |\-|Subvariant|Part name              |Description                                                                                                                         |
 |---------|--|-------|--|---------|--|---------|--|-------|--|----------|-----------------------|------------------------------------------------------------------------------------------------------------------------------------|
-|OF       |\-|AD     |\-|SBSM30   |\-|CM       |\-|       |\-|          |OF-AD-SBSM30-CM        |openFrame, Adapter, From SM30 smoothbore, To C-mount                                                                                |
+|OF       |\-|AD     |\-|SBSM30   |\-|CM       |\-|       |\-|          |[OF-AD-SBSM30-CM](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-AD-SBSM30-CM)        |openFrame, Adapter, From SM30 smoothbore, To C-mount                                                                                |
 |OF       |\-|AD     |\-|SBSM2    |\-|CM       |\-|       |\-|          |OF-AD-SBSM2-CM         |openFrame, Adapter, From SM2 smoothbore, To C-mount                                                                                 |
 |OF       |\-|AD     |\-|SP       |\-|TI-PILLAR|\-|       |\-|          |OF-AD-SP-TI-PILLAR     |openFrame, Adapter, From stage plate, To transillumination pillar                                                                   |
 |OF       |\-|AD     |\-|TI-PILLAR|\-|Ti-ARM   |\-|       |\-|          |OF-AD-TI-PILLAR-TI-ARM |openFrame, Adapter, From transillumination pillar, To transillumination arm                                                         |
