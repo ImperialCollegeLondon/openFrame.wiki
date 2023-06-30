@@ -1,4 +1,4 @@
-# OF-PP-SM30
+# OF-PP-SM30 - SM30 port plug
 
 ![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/2678543f-8039-4522-aba4-0af275d8826e)
 
