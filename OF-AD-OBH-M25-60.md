@@ -2,4 +2,6 @@
 
 ![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/0717a270-61e4-48dd-9fb6-643ea90e3e7e)
 
+[Fabrication information for OF-AD-OBH-M25-60](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-AD-OBH-M25-60.pdf)
+
 The OF-AD-OBH-M25-60 is an adapter that attaches to an objective holding bracket such as an [OF-AD-PZ-PI-Q545-OBH](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-AD-PZ-PI-Q545-OBH) and allows an M25 threaded objective to be screwed into it.
