@@ -1,0 +1,5 @@
+# OF-AD-LL-SM1
+
+![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/f2c2942f-b1dc-44da-922d-076fa8851f42)
+
+The OF-AD-LL-SM1 is an adapter that can be attached to an _openFrame_ layer such as [OF-LL-65](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-65) or an [OF-LL-80](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-80) to provide an SM1-threaded aperture at the centre of the layer. It is useful for the placement of certain alignment tools or if a 25mm optic needs to be held in place.
