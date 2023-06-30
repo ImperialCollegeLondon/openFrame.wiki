@@ -2,6 +2,8 @@
 
 ![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/2a3bfb42-6772-4cee-922f-f95b605a4493)
 
+[Fabrication information for OF-IN-MCH](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-IN-MCH.pdf)
+
 The OF-IN-MCH is an insert for holding a mirror or dichroic cube holder within some _openFrame_ layers, typically an [OF-LL-65](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-65) or [OF-LL-80](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-80). 
 
 If mounting a dichroic, the base design takes either a [Thorlabs CM1-DCH/M](https://www.thorlabs.com/thorproduct.cfm?partnumber=CM1-DCH/M) or a holder for [Cairn filter cubes](https://cairn-research.eu/products/accessories/filter-cubes/). If you wish to use a different holder for dichroics, then soem modification of the OF-IN-MCH will be required.
