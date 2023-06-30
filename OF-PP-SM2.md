@@ -1,4 +1,4 @@
-# OF-PP-SM2
+# OF-PP-SM2 - SM2 port plug
 
 ![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/1df68a83-70a7-4e89-911b-d1770ba66ddb)
 
