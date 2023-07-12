@@ -4,4 +4,4 @@
 
 [Fabrication information for OF-TI-ARM](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-TI-ARM.pdf)
 
-The OF-TI-ARM is a basic transillumination arm that attaches to the [OF-TI-PILLAR](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-TI-PILLAR) via the OF-AD-TI-PILLAR-TI-ARM adapter. It can be attached to a range of adapters that hold transillumination optics.
+The OF-TI-ARM is a basic transillumination arm that attaches to the [OF-TI-PILLAR](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-TI-PILLAR) via the [OF-AD-TI-PILLAR-TI-ARM](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-AD-TI-PILLAR-TI-ARM) adapter. It can be attached to a range of adapters that hold transillumination optics.
