@@ -27,6 +27,7 @@ Parts for the _openFrame_ are currently classed as either being:
 |OpenFrame|\-|Layer Insert|\-|Size/function|\-|x|\-|x|\-|x|Part name|Description                                                 |
 |---------|--|------------|--|-------------|--|-|--|-|--|-|---------|------------------------------------------------------------|
 |OF       |\-|IN          |\-|MCH          |\-| |\-| |\-| |[OF-IN-MCH](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-IN-MCH)|openFrame, Layer insert, For holding mirror/cube via adapter|
+|OF       |\-|IN          |\-|2P          |\-| OD |\-| |\-| |[OF-IN-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-IN-2P-OD)|openFrame, Layer insert, For holding mirrors to go to 2 ports facing opposite directions|
 
 ### Port plugs
 
@@ -40,14 +41,23 @@ Parts for the _openFrame_ are currently classed as either being:
 |OpenFrame|\-|Aperture Cover plate|\-|Size/function|\-|x|\-|x|\-|x|Part name|Description                             |
 |---------|--|--------------------|--|-------------|--|-|--|-|--|-|---------|----------------------------------------|
 |OF       |\-|AC                  |\-|00           |\-| |\-| |\-| |[OF-AC-00](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-AC-00) |openFrame, Aperture cover plate, Type 00|
+|OF       |\-|AC                  |\-|2P-OD           |\-| |\-| |\-| |[OF-AC-00](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-AC-00) |openFrame, Aperture cover plate, For [OF-IN-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-IN-2P-OD)|
 
 ### Clamps
 
 |OpenFrame|\-|Clamp|\-|Size/function|\-|x|\-|x|\-|x|Part name |Description                           |
 |---------|--|-----|--|-------------|--|-|--|-|--|-|----------|--------------------------------------|
-|OF       |\-|CL   |\-|LC           |  | |\-| |\-| |[OF-CL-LC](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-CL-LC)  |openFrame, clamp, For attaching layers|
+|OF       |\-|CL   |\-|LC           |  | |\-| |\-| |[OF-CL-LC](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-CL-LC)  |openFrame, Clamp, For attaching layers|
 |OF       |\-|CL   |\-|SM30         |\-| |\-| |\-| |[OF-CL-SM30](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-CL-SM30)|openFrame, C-clamp, For SM30 OD       |
 |OF       |\-|CL   |\-|SM2          |\-| |\-| |\-| |[OF-CL-SM2](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-CL-SM2) |openFrame, C-clamp, For SM2 OD        |
+
+### Handles
+
+|OpenFrame|\-|Handle|\-|For|\-|x|\-|x|\-|x|Part name |Description                           |
+|---------|--|-----|--|-------------|--|-|--|-|--|-|----------|--------------------------------------|
+|OF       |\-|HA   |\-|2P-OD           |  | |\-| |\-| |[OF-HA-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-HA-2P-OD)  |openFrame, Handle, For [OF-IN-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-IN-2P-OD)|
+|OF       |\-|HA   |\-|AC-00         |\-| |\-| |\-| |[OF-HA-AC-00](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-HA-AC-00)|openFrame, Handle, For [OF-AC-00](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-AC-00)       |
+
 
 ### Transilluminator
 
@@ -75,3 +85,4 @@ Parts for the _openFrame_ are currently classed as either being:
 |OF       |\-|AD     |\-|SM2      |\-|TL       |\-|NIKON  |\-|          |OF-AD-SM2-TL-NIKON     |openFrame, Adapter, From SM2, To Nikon Tube lens thread                                                                             |
 |OF       |\-|AD     |\-|SM2      |\-|TL       |\-|OLYMPUS|\-|          |OF-AD-SM2-TL-OLYMPUS   |openFrame, Adapter, From SM2, To Olympus Tube lens thread                                                                           |
 |OF       |\-|AD     |\-|LL       |\-|SM1      |\-|       |\-|          |OF-AD-LL-SM1           |openFrame, Adapter, From Layer, To SM1                                                                                              |
+|OF       |\-|AD     |\-|HA       |\-|IN-2P-OD      |\-|       |\-|          |OF-IN-2P-OD           |openFrame, Adapter, From Handle, To [OF-IN-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-IN-2P-OD)                                                                                              |
