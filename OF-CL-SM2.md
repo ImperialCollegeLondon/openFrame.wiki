@@ -4,5 +4,5 @@
 
 Fabrication information for OF-CL-SM2
 
-The OF-CL-SM2 is a clamp that attaches to an _openFrame_ [OF-LL-80](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-80) layer, and which accepts SM2 outer diameter tubes through the large bore. The screw perpendicular to the bore can be tightened to clamp the inserted tube in place once it is in position. This is typically used with items such as an OF-AD-SBSM2-CM adapter from C-mount to SM2 smoothbore outer diameter attached to a camera.
+The OF-CL-SM2 is a clamp that attaches to an _openFrame_ [OF-LL-80](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-80) layer, and which accepts SM2 outer diameter tubes through the large bore. The screw perpendicular to the bore can be tightened to clamp the inserted tube in place once it is in position. This is typically used with items such as an [OF-AD-SBSM2-CM](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-AD-SBSM2-CM) adapter from C-mount to SM2 smoothbore outer diameter attached to a camera.
 
