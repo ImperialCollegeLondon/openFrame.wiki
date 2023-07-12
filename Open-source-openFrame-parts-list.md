@@ -41,7 +41,7 @@ Parts for the _openFrame_ are currently classed as either being:
 |OpenFrame|\-|Aperture Cover plate|\-|Size/function|\-|x|\-|x|\-|x|Part name|Description                             |
 |---------|--|--------------------|--|-------------|--|-|--|-|--|-|---------|----------------------------------------|
 |OF       |\-|AC                  |\-|00           |\-| |\-| |\-| |[OF-AC-00](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-AC-00) |openFrame, Aperture cover plate, Type 00|
-|OF       |\-|AC                  |\-|2P-OD           |\-| |\-| |\-| |[OF-AC-00](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-AC-00) |openFrame, Aperture cover plate, For [OF-IN-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-IN-2P-OD)|
+|OF       |\-|AC                  |\-|2P-OD           |\-| |\-| |\-| |[OF-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-AC-00) |openFrame, Aperture cover plate, For [OF-IN-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-IN-2P-OD)|
 
 ### Clamps
 
