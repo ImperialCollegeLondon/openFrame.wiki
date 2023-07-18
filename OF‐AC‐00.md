@@ -1,6 +1,6 @@
 # OF-AC-00
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/11a49d6b-b33f-472a-819c-feb7d70911f0)
+![image](https://github.com/ImperialCollegeLondon/openFrame/Wiki_images/OF-AC-00.png)
 
 [Fabrication information for OF-AC-00](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-AC-00.pdf)
 
