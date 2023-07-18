@@ -1,6 +1,6 @@
 # OF-AD-FL-PZ-PI-Q545
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/83c77a90-57ac-42da-8603-67b44e87a9c8)
+![image](https://github.com/ImperialCollegeLondon/openFrame/wiki/Wiki_images/OF‐AD‐FL‐PZ‐PI‐Q545.png)
 
 [Fabrication information for OF-AD-FL-PZ-PI-Q545](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-AD-FL-PZ-PI-Q545.pdf)
 
