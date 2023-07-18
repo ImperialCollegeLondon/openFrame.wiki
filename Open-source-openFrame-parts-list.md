@@ -15,19 +15,19 @@ Parts for the _openFrame_ are currently classed as either being:
 
 |OpenFrame|\-|Layer|\-|Size/function|\-|Subvariant|\-|x|\-|x|Part name   |Description                                          |
 |---------|--|-----|--|-------------|--|---|--|-|--|-|------------|-----------------------------------------------------|
-|OF       |\-|LL   |\-|65           |\-|   |\-| |\-| |[OF-LL-65](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-65)    |openFrame, Layer, 65mm                               |
-|OF       |\-|LL   |\-|80           |\-|   |\-| |\-| |[OF-LL-80](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-80)    |openFrame, Layer, 80mm                               |
-|OF       |\-|LL   |\-|TL           |\-|   |\-| |\-| |[OF-LL-TL](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-TL)    |openFrame, Layer, tube lens spacer                   |
-|OF       |\-|LL   |\-|BP           |\-|   |\-| |\-| |[OF-LL-BP](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-BP)    |openFrame, Layer, base plate                         |
-|OF       |\-|LL   |\-|SP           |\-|   |\-| |\-| |[OF-LL-SP](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-SP)    |openFrame, Layer, stage plate                        |
-|OF       |\-|LL   |\-|FL           |\-|MOT|\-| |\-| |[OF-LL-FL-MOT](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-LL-FL-MOT)|openFrame, Layer, Focusing Layer, motorised z options|
+|OF       |\-|LL   |\-|65           |\-|   |\-| |\-| |[OF-LL-65](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF%E2%80%90LL%E2%80%9065)    |openFrame, Layer, 65mm                               |
+|OF       |\-|LL   |\-|80           |\-|   |\-| |\-| |[OF-LL-80](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF%E2%80%90LL%E2%80%9080)    |openFrame, Layer, 80mm                               |
+|OF       |\-|LL   |\-|TL           |\-|   |\-| |\-| |[OF-LL-TL](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF%E2%80%90LL%E2%80%90TL)    |openFrame, Layer, tube lens spacer                   |
+|OF       |\-|LL   |\-|BP           |\-|   |\-| |\-| |[OF-LL-BP](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF%E2%80%90LL%E2%80%90BP)    |openFrame, Layer, base plate                         |
+|OF       |\-|LL   |\-|SP           |\-|   |\-| |\-| |[OF-LL-SP](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF%E2%80%90LL%E2%80%90SP)    |openFrame, Layer, stage plate                        |
+|OF       |\-|LL   |\-|FL           |\-|MOT|\-| |\-| |[OF-LL-FL-MOT](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF%E2%80%90LL%E2%80%90FL%E2%80%90MOT)|openFrame, Layer, Focusing Layer, motorised z options|
 
 ### Inserts
 
 |OpenFrame|\-|Layer Insert|\-|Size/function|\-|x|\-|x|\-|x|Part name|Description                                                 |
 |---------|--|------------|--|-------------|--|-|--|-|--|-|---------|------------------------------------------------------------|
-|OF       |\-|IN          |\-|MCH          |\-| |\-| |\-| |[OF-IN-MCH](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-IN-MCH)|openFrame, Layer insert, For holding mirror/cube via adapter|
-|OF       |\-|IN          |\-|2P          |\-| OD |\-| |\-| |[OF-IN-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-IN-2P-OD)|openFrame, Layer insert, For holding mirrors to go to 2 ports facing opposite directions|
+|OF       |\-|IN          |\-|MCH          |\-| |\-| |\-| |[OF-IN-MCH](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF%E2%80%90IN%E2%80%90MCH)|openFrame, Layer insert, For holding mirror/cube via adapter|
+|OF       |\-|IN          |\-|2P          |\-| OD |\-| |\-| |[OF-IN-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF%E2%80%90IN%E2%80%902P%E2%80%90OD)|openFrame, Layer insert, For holding mirrors to go to 2 ports facing opposite directions|
 
 ### Port plugs
 
