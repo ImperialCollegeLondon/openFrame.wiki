@@ -56,7 +56,7 @@ Parts for the _openFrame_ are currently classed as either being:
 |OpenFrame|\-|Handle|\-|For|\-|x|\-|x|\-|x|Part name |Description                           |
 |---------|--|-----|--|-------------|--|-|--|-|--|-|----------|--------------------------------------|
 |OF       |\-|HA   |\-|2P-OD           |  | |\-| |\-| |[OF-HA-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-HA-2P-OD)  |openFrame, Handle, For [OF-IN-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-IN-2P-OD)|
-|OF       |\-|HA   |\-|AC-00         |\-| |\-| |\-| |[OF-HA-AC-00](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-HA-AC-00)|openFrame, Handle, For [OF-AC-00](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-AC-00)       |
+|OF       |\-|HA   |\-|AC-00         |\-| |\-| |\-| |[OF-HA-AC-00](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF%E2%80%90HA%E2%80%90AC%E2%80%9000)|openFrame, Handle, For [OF-AC-00](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-AC-00)       |
 
 
 ### Transilluminator
