@@ -2,6 +2,6 @@
 
 ![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/fa412eff-5c66-42bd-baac-27818c5e6d25)
 
-[Fabrication information for OF-AD-PZ-PI-Q545-OBH](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-AD-PZ-PI-Q545-OBH.pdf)
+[Fabrication information for OF-AD-PZ-PI-Q545-OBH](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF%E2%80%90AD%E2%80%90PZ%E2%80%90PI%E2%80%90Q545%E2%80%90OBH.pdf)
 
-The OF-AD-PZ-PI-Q545-OBH is an adapter that attaches to a [Physik Instrumente Q.545](https://www.physikinstrumente.co.uk/en/products/linear-stages/miniature-linear-stages/q-545-q-motion-precision-linear-stage-103170) single-axis piezoelectric positioner, and acts as an objective holding bracket. An adapter such as a [OF-AD-OBH-M25-60](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF-AD-OBH-M25-60) can be used to adapt to the required threading for a given objective (in this case, an M25 threaded objective with a 60mm parfocal distance).
+The OF-AD-PZ-PI-Q545-OBH is an adapter that attaches to a [Physik Instrumente Q.545](https://www.physikinstrumente.co.uk/en/products/linear-stages/miniature-linear-stages/q-545-q-motion-precision-linear-stage-103170) single-axis piezoelectric positioner, and acts as an objective holding bracket. An adapter such as a [OF-AD-OBH-M25-60](https://github.com/ImperialCollegeLondon/openFrame/wiki/OF%E2%80%90AD%E2%80%90OBH%E2%80%90M25%E2%80%9060) can be used to adapt to the required threading for a given objective (in this case, an M25 threaded objective with a 60mm parfocal distance).
