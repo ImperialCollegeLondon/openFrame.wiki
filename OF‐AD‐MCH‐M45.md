@@ -1,6 +1,6 @@
 # OF-AD-MCH-M45
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/a657f359-9997-47ed-aa85-238ada59fe9b)
+![OF-AD-MCH-M45](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/f9046ee8-1a97-4332-bd2d-c486e552e56d)
 
 [Fabrication information for OF-AD-MCH-M45](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-AD-MCH-M45.pdf)
 
