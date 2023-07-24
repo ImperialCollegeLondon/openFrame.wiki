@@ -1,6 +1,6 @@
 # OF-IN-MCH
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/2a3bfb42-6772-4cee-922f-f95b605a4493)
+![OF‐IN‐MCH](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/ae85cbc5-b1f7-4c1a-9412-c6f88cce0e73)
 
 [Fabrication information for OF-IN-MCH](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-IN-MCH.pdf)
 
