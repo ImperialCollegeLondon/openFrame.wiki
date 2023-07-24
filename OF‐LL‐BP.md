@@ -1,6 +1,6 @@
 # OF-LL-BP - _openFrame_ base plate
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/b96049a0-7341-4dee-a81f-cb7cbaa05219)
+![OF‐LL‐BP](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/a4e891bc-7e42-43bc-a00b-f707a01ce7b4)
 
 [Fabrication information for OF-LL-BP](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-LL-BP.pdf)
 
