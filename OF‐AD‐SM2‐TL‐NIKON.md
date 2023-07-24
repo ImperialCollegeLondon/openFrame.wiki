@@ -1,6 +1,6 @@
 # OF-AD-SM2-TL-NIKON
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/ad2878c5-7c49-4ee4-8f02-3b631a19f1d6)
+![OF‐AD‐SM2‐TL‐NIKON](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/a61511a9-3115-462f-a5ff-041850d55515)
 
 [Fabrication information for OF-AD-SM2-TL-NIKON](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-AD-SM2-TL-NIKON.pdf)
 
