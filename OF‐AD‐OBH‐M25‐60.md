@@ -1,6 +1,6 @@
 # OF-AD-OBH-M25-60
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/0717a270-61e4-48dd-9fb6-643ea90e3e7e)
+![OF-AD-OBH-M25-60](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/164e4cdd-464e-41ba-98c7-9aa2184da89b)
 
 [Fabrication information for OF-AD-OBH-M25-60](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-AD-OBH-M25-60.pdf)
 
