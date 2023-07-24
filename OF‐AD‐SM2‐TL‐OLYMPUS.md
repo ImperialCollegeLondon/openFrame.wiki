@@ -1,6 +1,6 @@
 # OF-AD-SM2-TL-OLYMPUS
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/daa1d35f-806c-40bc-9fb3-5126dd0e0980)
+![OF‐AD‐SM2‐TL‐OLYMPUS](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/63d54a5e-02ad-4a03-87e0-39748e0c7e90)
 
 [Fabrication information for OF-AD-SM2-TL-OLYMPUS](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-AD-SM2-TL-OLYMPUS.pdf)
 
