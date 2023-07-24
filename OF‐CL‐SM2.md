@@ -1,6 +1,6 @@
 # OF-CL-SM2
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/88a4e8b2-3c4c-4e26-be6a-1b60b998d76c)
+![OF-CL-SM2](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/90e9d0cc-f63d-438a-8afa-70c0bd711255)
 
 Fabrication information for OF-CL-SM2
 
