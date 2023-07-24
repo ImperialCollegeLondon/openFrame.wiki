@@ -1,6 +1,6 @@
 # OF-LL-TL - _openFrame_ tube lens spacer layer
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/1db39b52-fb2b-4944-8f27-29e220f06974)
+![OF‐LL‐TL](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/2419a5b9-3757-4020-a803-ea8fdb8fc682)
 
 [Fabrication information for OF-LL-TL](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-LL-TL.pdf)
 
