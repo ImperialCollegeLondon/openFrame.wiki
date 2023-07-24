@@ -1,6 +1,6 @@
 # OF-LL-SP - _openFrame_ stage adapter plate
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/4d5398e2-ccd4-4ac3-bca2-b9b283739e05)
+![OF‐LL‐SP](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/849f5177-f599-4dc1-9c88-0d336c0cf303)
 
 [Fabrication information for OF-LL-SP](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-LL-SP.pdf)
 
