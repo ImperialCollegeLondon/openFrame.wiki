@@ -1,6 +1,6 @@
 # OF-AD-PZ-PI-Q545-OBH
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/fa412eff-5c66-42bd-baac-27818c5e6d25)
+![OF-AD-PZ-PI-Q545-OBH](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/97c76e43-b381-47a9-a617-506b6eb7c8c5)
 
 [Fabrication information for OF-AD-PZ-PI-Q545-OBH](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF%E2%80%90AD%E2%80%90PZ%E2%80%90PI%E2%80%90Q545%E2%80%90OBH.pdf)
 
