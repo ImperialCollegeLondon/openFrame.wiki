@@ -1,6 +1,6 @@
 # OF-IN-2P-OD
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/6299e00f-03ab-48dc-bd44-0e1ddc11a449)
+![OF-IN-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/cfc45432-06fa-44ae-849f-c18a17fc028b)
 
 [Fabrication information for OF-IN-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-IN-2P-OD.pdf)
 
