@@ -1,6 +1,6 @@
 # OF-AC-2P-OD
 
-![OF‐AC‐2P‐OD](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/5f6043bc-bb49-4dff-b025-2e63da2e7c9a)
+![OF‐AC‐2P‐OD](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/164c2f01-4300-42a5-9503-86dec03638ed)
 
 [Fabrication information for OF-AC-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-AC-2P-OD.pdf)
 
