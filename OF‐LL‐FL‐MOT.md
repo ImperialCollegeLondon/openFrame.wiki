@@ -1,6 +1,6 @@
 # OF-LL-FL-MOT - _openFrame_ focusing layer (motorisable) with space for dichroic cube
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/71a0116f-e6ad-467d-a8dd-c04547ef5aea)
+![OF‐LL‐FL‐MOT](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/2c0caf43-ae9e-457f-845f-e0bc52292e38)
 
 [Fabrication information for OF-LL-FL-MOT](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-LL-FL-MOT.pdf)
 
