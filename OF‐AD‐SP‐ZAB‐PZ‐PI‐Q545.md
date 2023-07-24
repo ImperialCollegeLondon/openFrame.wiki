@@ -1,6 +1,6 @@
 # OF-AD-SP-ZAB-PZ-PI-Q545
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/98520287-ce4a-4a39-a380-39d61c166703)
+![OF-AD-SP-ZAB-PZ-PI-Q545](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/0bd4d85c-646f-4d36-9ac4-76a45791ec22)
 
 [Fabrication information for OF-AD-SP-ZAB-PZ-PI-Q545](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-AD-SP-ZAB-PZ-PI-Q545.pdf)
 
