@@ -1,6 +1,6 @@
 # OF-HA-2P-OD
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/d4cc2828-8ec2-4891-a497-091b649e83db)
+![OF-HA-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/9674be86-eb7d-415e-85a1-20953d45de60)
 
 [Fabrication information for OF-HA-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-HA-2P-OD.pdf)
 
