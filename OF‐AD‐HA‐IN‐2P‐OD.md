@@ -1,6 +1,6 @@
 # OF-AD-HA-IN-2P-OD
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/05819bba-85fb-450a-bba9-c91b6d6b6ba8)
+![OF‐AD‐HA‐IN‐2P‐OD](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/9b84b24f-152e-41fd-95ad-96c8b9419adc)
 
 [Fabrication information for OF-AD-HA-IN-2P-OD](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-AD-HA-IN-2P-OD.pdf)
 
