@@ -1,6 +1,6 @@
 # OF-PP-SM30 - SM30 port plug
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/2678543f-8039-4522-aba4-0af275d8826e)
+![OF‐PP‐SM30](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/f2707932-8d8d-4f19-8b69-af80edfb308f)
 
 [Fabrication information for OF-PP-SM30](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-PP-SM30.pdf)
 
