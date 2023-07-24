@@ -1,6 +1,6 @@
 # OF-AD-SBSM30-CM
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/471b98f5-1d02-4bd2-92ac-3bbd0b95e3f1)
+![OF‐AD‐SBSM30‐CM](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/441fb8e6-c306-46fa-a613-55c1efb7b398)
 
 [Fabrication information for OF-AD-SBSM30-CM](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-AD-SBSM30-CM.pdf)
 
