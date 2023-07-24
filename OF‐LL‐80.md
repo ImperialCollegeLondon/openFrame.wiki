@@ -1,6 +1,6 @@
 # OF-LL-80 - 80mm _openFrame_ layer
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/04d85593-f186-4e34-a097-78cb94b34ed8)
+![OF‐LL‐80](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/a71f2084-2b0e-4701-b0e0-e38183610536)
 
 [Fabrication information for OF-LL-80](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-LL-80.pdf)
 
