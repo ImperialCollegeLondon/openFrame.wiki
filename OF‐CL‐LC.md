@@ -1,6 +1,6 @@
 # OF-CL-LC
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/8ca476ac-6e8c-458d-a513-1553447de6ba)
+![OF-CL-LC](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/39d4c944-cdaa-4468-9ef4-359ea5fc6b58)
 
 [Fabrication information for OF-CL-LC](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-CL-LC.pdf)
 
