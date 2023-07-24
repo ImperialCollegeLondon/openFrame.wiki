@@ -1,6 +1,6 @@
 # OF-AD-SP-TI-PILLAR
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/b2db99dc-3122-4689-ab8d-c6b9998de63a)
+![OF-AD-SP-TI-PILLAR](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/75c8a204-724f-4e45-ab1b-d8b78e3e7db6)
 
 [Fabrication information for OF-AD-SP-TI-PILLAR](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-AD-SP-TI-PILLAR.pdf)
 
