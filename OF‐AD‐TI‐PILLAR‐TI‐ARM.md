@@ -1,6 +1,6 @@
 # OF-AD-TI-PILLAR-TI-ARM
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/591d160d-ccd7-42af-a45b-880d10edf0bf)
+![OF-AD-TI-PILLAR-TI-ARM](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/56e8e63c-fc2a-42c1-9c2d-4de331ee3c63)
 
 [Fabrication information for OF-AD-TI-PILLAR-TI-ARM](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-AD-TI-PILLAR-TI-ARM.pdf)
 
