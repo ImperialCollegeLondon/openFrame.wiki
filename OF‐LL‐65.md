@@ -1,6 +1,6 @@
 # OF-LL-65 - 65mm _openFrame_ layer
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/608ee7c9-597e-46c7-a4f4-87f1adb98593)
+![OF‐LL‐65](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/787d0e70-b84a-481e-a839-1856a201896c)
 
 [Fabrication information for OF-LL-65](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-LL-65.pdf)
 
