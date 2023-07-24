@@ -1,6 +1,6 @@
 # OF-TI-PILLAR
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/397169b1-f288-4a5c-9640-de3662c90e55)
+![OF‐TI‐PILLAR](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/8be8a2bf-2a66-4795-87fd-656e338bb68e)
 
 [Fabrication information for OF-TI-PILLAR](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-TI-PILLAR.pdf)
 
