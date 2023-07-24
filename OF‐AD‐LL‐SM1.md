@@ -1,6 +1,6 @@
 # OF-AD-LL-SM1
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/f2c2942f-b1dc-44da-922d-076fa8851f42)
+![OF‐AD‐LL‐SM1](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/552c8ebe-dc7d-4cd5-addb-518934e1f88b)
 
 [Fabrication information for OF-AD-LL-SM1](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-AD-LL-SM1.pdf)
 
