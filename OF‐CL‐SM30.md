@@ -1,6 +1,6 @@
 # OF-CL-SM30
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/472f981e-4250-4ce4-b72c-44ea8a0ed52c)
+![OF-CL-SM30](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/b80ffbcd-75a4-438e-af4e-02ff96fd8c37)
 
 [Fabrication information for OF-CL-SM30](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-CL-SM30.pdf)
 
