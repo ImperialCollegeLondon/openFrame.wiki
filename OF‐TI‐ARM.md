@@ -1,6 +1,6 @@
 # OF-TI-ARM
 
-![image](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/bb542b8b-5dd0-4a5d-a5bb-88af7b7aea88)
+![OF‐TI‐ARM](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/0499e25b-e494-4977-bf49-83d02f65a596)
 
 [Fabrication information for OF-TI-ARM](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-TI-ARM.pdf)
 
