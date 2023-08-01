@@ -2,7 +2,7 @@
 This page contains general assembly instructions for completed _openFrame_ layers and transillumination parts. The assumption is that each layer has been assembled as shown in the page for that layer.
 
 ## Stacking layers
-The layer components of the _openFrame_ are oriented with respect to each other via the use of a pair of dowel pins. For any given pair of layers, the dowel pins are inserted into the dowel holes at the top of the lower layer, as shown by the vertical red arrows on the layer on the left in the image below. The layer to be stacked on top will have a ring of 8 dowel pin holes on the dovetail, as shown by the horizontal yellow arrows on the layer on the right in the image below. 
+The layer components of the _openFrame_ are oriented with respect to each other via the use of a pair of dowel pins. For any given pair of layers, the dowel pins (4mm diameter x 6mm length e.g. https://www.accu.co.uk/dowel-pins/72668-HDP-4-6-A1) are inserted into the two dowel holes at the top of the lower layer, as shown by the vertical red arrows on the layer on the left in the image below. The layer to be stacked on top will have a ring of 8 dowel pin holes on the dovetail, as shown by the horizontal yellow arrows on the layer on the right in the image below. 
 
 ![Stacking_layers_guide_Img_00](https://github.com/ImperialCollegeLondon/openFrame/assets/63599428/657b0ae3-76fd-437d-a355-717e57444001)
 
