@@ -1,7 +1,6 @@
 # OF-LL-CORE - Core 72mm _openFrame_ layer
 
-<img width="674" height="665" alt="image" src="https://github.com/user-attachments/assets/aaa5ec31-6756-4969-9d29-db58cfa280c6" />
-![OF‐LL‐CORE](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20CAD/OF-LL-CORE.stp)
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/aaa5ec31-6756-4969-9d29-db58cfa280c6" />
 
 [Fabrication information for OF-LL-CORE](https://github.com/ImperialCollegeLondon/openFrame/blob/main/openFrame%20part%20description%20PDFs/OF-LL-CORE.pdf)
 
